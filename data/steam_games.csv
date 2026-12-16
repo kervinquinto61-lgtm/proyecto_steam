@@ -1,0 +1,19 @@
+titulo,genero,precio_usd,descuento_pct,resenas_positivas_pct,horas_promedio,precio_pen,precio_final_pen
+Hollow Knight,Indie,14.99,0,97,42,33.5,33.5
+Celeste,Indie,19.99,0,97,18,44.99,44.99
+Elden Ring,RPG,59.99,0,92,110,175.0,175.0
+Cyberpunk 2077,RPG,59.99,0,83,65,199.0,199.0
+Stardew Valley,Indie,14.99,0,98,95,39.95,39.95
+Hades,Roguelike,24.99,0,98,55,53.0,53.0
+Left 4 Dead 2,Accion,9.99,0,97,48,23.49,23.49
+Terraria,Indie,9.99,0,97,120,23.0,23.0
+Red Dead Redemption 2,Accion,59.99,0,91,85,219.9,219.9
+Vampire Survivors,Roguelike,4.99,25,98,35,11.99,8.99
+The Witcher 3,RPG,49.99,0,96,105,119.95,119.95
+Balatro,Roguelike,14.99,0,97,40,33.5,33.5
+DOOM Eternal,Accion,29.99,0,91,28,104.0,104.0
+Portal 2,Puzzle,9.99,0,98,16,23.49,23.49
+God of War,Accion,49.99,0,96,32,159.0,159.0
+Sekiro: Shadows Die Twice,Accion,59.99,0,95,45,217.0,217.0
+Cuphead,Indie,19.99,0,96,20,49.95,49.95
+Subnautica,Indie,29.99,0,96,35,110.0,110.0
